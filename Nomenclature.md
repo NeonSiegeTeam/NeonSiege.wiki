@@ -1,7 +1,7 @@
-Chateau(Castel) :
+## Chateau(Castel)
 Structure de base
 
-Obstacle(Obstacle):
+## Obstacle(Obstacle)
 Elément destructible ajouté au château
 
 
