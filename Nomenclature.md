@@ -1,4 +1,4 @@
-## Chateau(Castel)
+## Chateau(Castle)
 Structure de base
 
 ## Obstacle(Obstacle)
